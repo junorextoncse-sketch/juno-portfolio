@@ -1,0 +1,436 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A. Juno Rexton | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1c;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #10182d;
+    padding: 17px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #293958;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 17px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+section {
+    padding: 80px 10%;
+    scroll-margin-top: 80px;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: radial-gradient(circle at 80% 30%,
+    #30205b 0%, transparent 40%);
+}
+
+.tag {
+    color: #a78bfa;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #bdc6dc;
+    max-width: 650px;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    background: #7855db;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    margin-top: 25px;
+    border-radius: 7px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #9b7af5;
+    transform: translateY(-3px);
+}
+
+h2 {
+    font-size: 32px;
+    color: #a78bfa;
+    margin-bottom: 25px;
+}
+
+.about-text {
+    color: #c6cde0;
+    max-width: 850px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111b32;
+    padding: 25px;
+    border: 1px solid #293958;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #a78bfa;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #bdc6dc;
+    font-size: 15px;
+}
+
+.skill {
+    display: inline-block;
+    background: #25234a;
+    color: #c4b5fd;
+    padding: 9px 18px;
+    margin: 7px;
+    border-radius: 20px;
+    border: 1px solid #55458d;
+}
+
+.contact {
+    text-align: center;
+    background: #10182d;
+}
+
+.contact p {
+    color: #c6cde0;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #060a15;
+    color: #8792aa;
+    font-size: 14px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 4%;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">JUNO.DEV</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+
+    <div class="tag">WELCOME TO MY PORTFOLIO</div>
+
+    <h1>
+        Hello, I'm<br>
+        <span>A. Juno Rexton</span>
+    </h1>
+
+    <p>
+        A Computer Science and Engineering student
+        passionate about programming, technology
+        and software development. Currently learning
+        Python and exploring the world of computer science.
+    </p>
+
+    <a href="#about" class="btn">
+        Explore My Portfolio
+    </a>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <p class="about-text">
+        I am A. Juno Rexton, a Bachelor of Engineering
+        student in Computer Science and Engineering.
+        I have a strong interest in programming and
+        modern technologies.
+
+        I am currently learning Python and improving
+        my technical and problem-solving abilities.
+        My goal is to gain practical experience,
+        develop useful software applications and
+        build a successful career in the IT industry.
+    </p>
+
+    <br>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Personal Details</h3>
+            <p>Name: A. Juno Rexton</p>
+            <p>Register No: 811226104034</p>
+            <p>Department: B.E. CSE</p>
+        </div>
+
+        <div class="card">
+            <h3>Career Interests</h3>
+            <p>Python Development</p>
+            <p>Software Development</p>
+            <p>Technology and Innovation</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education">
+
+    <h2>Education</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>B.E. Computer Science</h3>
+            <p>Undergraduate Degree</p>
+            <p>Currently Pursuing</p>
+            <p>Department: CSE</p>
+        </div>
+
+        <div class="card">
+            <h3>Higher Secondary</h3>
+            <p>
+                Periyar Centenary Memorial
+                Higher Secondary School
+            </p>
+            <p>12th Standard Completed</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <p class="about-text">
+        My current technical knowledge and areas
+        of learning include:
+    </p>
+
+    <br>
+
+    <span class="skill">Python</span>
+    <span class="skill">Basic Computer Knowledge</span>
+    <span class="skill">Problem Solving</span>
+    <span class="skill">Programming Fundamentals</span>
+    <span class="skill">HTML - Learning</span>
+    <span class="skill">CSS - Learning</span>
+    <span class="skill">GitHub - Learning</span>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+
+    <h2>Projects & Interests</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>WallGuard</h3>
+
+            <p>Hidden Water Leakage Detection System</p>
+
+            <p>
+                A proposed student project concept
+                focused on detecting hidden water
+                leakage through vibration analysis
+                and alert notifications.
+            </p>
+
+            <p><br>Status: Concept / Planning</p>
+        </div>
+
+        <div class="card">
+            <h3>Python Practice</h3>
+
+            <p>
+                Learning Python programming,
+                understanding programming logic
+                and developing beginner-level
+                coding exercises.
+            </p>
+
+            <p><br>Status: Learning</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CERTIFICATIONS SECTION -->
+<section id="certifications">
+
+    <h2>Certifications</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Python Course Completion</h3>
+
+            <p>
+                Completed a Python programming course
+                and gained introductory knowledge
+                of Python concepts.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CAREER OBJECTIVE -->
+<section id="objective">
+
+    <h2>Career Objective</h2>
+
+    <p class="about-text">
+        To continuously improve my programming
+        and technical skills, gain practical
+        experience through projects and internships,
+        and become a skilled software developer
+        who contributes to innovative technology
+        solutions.
+    </p>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>Interested in connecting or collaborating?</p>
+
+    <p>Email: junorextoncse@igceng.com</p>
+
+    <a class="btn"
+       href="mailto:junorextoncse@igceng.com">
+       Send Me an Email
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>
+        © <span id="year"></span>
+        A. Juno Rexton | Personal Portfolio
+    </p>
+
+    <p>Designed with HTML, CSS and JavaScript</p>
+
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
